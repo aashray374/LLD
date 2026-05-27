@@ -1,4 +1,4 @@
-package LLD.BehavioralPatterns.iterator;
+package BehavioralPatterns.iterator;
 
 public interface Iterator {
     public Boolean hasNext();

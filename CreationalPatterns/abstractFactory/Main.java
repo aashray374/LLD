@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.abstractFactory;
+package  CreationalPatterns.abstractFactory;
 
 public class Main {
     public static void main(String[] args) {

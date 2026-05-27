@@ -1,4 +1,4 @@
-package LLD.BehavioralPatterns.strategy;
+package  BehavioralPatterns.strategy;
 
 public class UPIPayment implements PaymentStrategy {
 

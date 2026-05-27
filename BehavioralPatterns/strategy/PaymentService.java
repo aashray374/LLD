@@ -1,4 +1,4 @@
-package LLD.BehavioralPatterns.strategy;
+package  BehavioralPatterns.strategy;
 
 public class PaymentService {
     private PaymentStrategy strategy;

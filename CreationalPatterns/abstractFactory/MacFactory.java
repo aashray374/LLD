@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.abstractFactory;
+package  CreationalPatterns.abstractFactory;
 
 public class MacFactory implements UIFactory {
     

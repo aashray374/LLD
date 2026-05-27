@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.abstractFactory;
+package  CreationalPatterns.abstractFactory;
 
 public interface UIFactory{
     public ButtonInterface renderButton();

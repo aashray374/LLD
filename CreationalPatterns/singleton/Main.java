@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.singleton;
+package  CreationalPatterns.singleton;
 
 public class Main {
     public static void main(String[] args) {

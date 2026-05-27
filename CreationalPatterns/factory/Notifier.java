@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.factory;
+package  CreationalPatterns.factory;
 
 public interface Notifier{
     void sendNotification();

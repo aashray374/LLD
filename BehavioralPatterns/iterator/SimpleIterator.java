@@ -1,4 +1,4 @@
-package LLD.BehavioralPatterns.iterator;
+package BehavioralPatterns.iterator;
 
 public class SimpleIterator implements Iterator{
     private Playlist playlist;

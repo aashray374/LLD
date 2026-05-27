@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.factory;
+package  CreationalPatterns.factory;
 
 public class SMSNotifer implements Notifier{
 

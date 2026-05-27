@@ -1,4 +1,4 @@
-package LLD.BehavioralPatterns.iterator;
+package BehavioralPatterns.iterator;
 
 import java.util.ArrayList;
 import java.util.List;

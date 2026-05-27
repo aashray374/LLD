@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.builder;
+package  CreationalPatterns.builder;
 
 public class User {
     String name;

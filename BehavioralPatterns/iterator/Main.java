@@ -1,4 +1,4 @@
-package LLD.BehavioralPatterns.iterator;
+package BehavioralPatterns.iterator;
 
 public class Main {
     public static void main(String[] args) {

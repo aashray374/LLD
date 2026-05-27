@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.singleton;
+package  CreationalPatterns.singleton;
 
 public class Logger {
     private static Logger instance;

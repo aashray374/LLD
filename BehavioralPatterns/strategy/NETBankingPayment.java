@@ -1,4 +1,4 @@
-package LLD.BehavioralPatterns.strategy;
+package  BehavioralPatterns.strategy;
 
 public class NETBankingPayment implements PaymentStrategy {
     

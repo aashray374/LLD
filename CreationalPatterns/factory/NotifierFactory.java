@@ -1,4 +1,4 @@
-package LLD.CreationalPatterns.factory;
+package  CreationalPatterns.factory;
 
 public class NotifierFactory {
     public static Notifier getNotifier(String type){
